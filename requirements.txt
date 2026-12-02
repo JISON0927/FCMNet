@@ -1,0 +1,12 @@
+torch>=2.1
+torchvision>=0.16
+timm>=0.9
+mamba-ssm>=2,<3
+safetensors
+pytorch-lightning>=2.2,<3
+tensorboard
+numpy
+Pillow>=9.1
+opencv-python-headless
+prettytable
+tqdm
